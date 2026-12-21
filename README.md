@@ -31,8 +31,8 @@ Sou graduando em Ciência da Computação e construo projetos de dados e IA do i
 ## Formação
 
 - **Ciência da Computação**, bacharelado (em andamento)
-- **Banco de Dados**, tecnólogo, PUC Minas (início em 2027)
-- **Inteligência Artificial e Machine Learning**, tecnólogo, UNIASSELVI (início em 2027)
+- **Banco de Dados**, tecnólogo, PUC Minas 
+- **Inteligência Artificial e Machine Learning**, tecnólogo, UNIASSELVI 
 
 ## Pesquisa
 
